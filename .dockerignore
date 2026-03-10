@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+venv/
+env/
+.env
+.git
+.gitignore
+test_*.py
+server*.log
+uvicorn*.log
+playwright_error.log
+requirements_raw.txt
+.DS_Store
